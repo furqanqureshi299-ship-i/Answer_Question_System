@@ -1,0 +1,32 @@
+FINAL REPORT — QUESTION ANSWER AI CHATBOT (TEXT ONLY)
+
+Project purpose
+A simple AI chatbot that accepts typed questions and gives easy text answers.
+
+Implemented features
+1. Text-only chat interface.
+2. Supports Urdu, Roman Urdu and English questions.
+3. Gives short and simple answers by default.
+4. Uses Groq language model API.
+5. Saves chat history locally in chat_history.json.
+6. Delete Chat button clears saved conversation history.
+7. START_ASSISTANT.bat and RUN_ASSISTANT.bat launch the app without opening VS Code.
+
+Removed features
+- Microphone input and speech recognition.
+- Voice output / text-to-speech.
+- Audio playback and interruption controls.
+- Countdown timer and spoken alerts.
+- Microphone testing utilities.
+
+Dependencies
+- Python 3.11 or 3.12
+- groq Python package
+
+Configuration
+The user supplies their own GROQ_API_KEY in the .env file.
+The app tries the configured Groq model and configured fallback model IDs.
+
+Testing
+- Python syntax compilation is performed before packaging.
+- Live Groq API behavior requires the user's own API key and internet connection.
